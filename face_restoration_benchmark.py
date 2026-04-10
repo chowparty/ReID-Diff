@@ -1,7 +1,4 @@
 """
-benchmarks_relight_facehallucination.py
-========================================
-
 Benchmarking suite for two related face restoration tasks:
 
   1. **Face Relighting** — recovering a well-lit, clean face image from a
