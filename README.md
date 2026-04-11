@@ -8,7 +8,7 @@ This is a Google Colab notebook (exported as a `.py` file) that benchmarks a pro
 
 The pipeline takes a clean face image, intentionally degrades it (dark + blurry + noisy), then tries to restore it using different methods and compares the results.
 
-**Degradation stuff:**
+**Degradation:**
 - Simulates realistic low-light camera captures — thinks about exposure reduction, sensor noise (Poisson + Gaussian), camera response curves, color temperature shifts, downsampling, and optional JPEG compression. It's trying to be physically accurate about how bad photos actually happen.
 
 **The restoration methods being compared:**
