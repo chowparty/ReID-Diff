@@ -1,1 +1,23 @@
-venv
+# Local Python environments and bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# External credentials and local environment
+kaggle.json
+.env
+
+# OS/editor files
+.DS_Store
+.AppleDouble
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
